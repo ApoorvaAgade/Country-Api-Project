@@ -1,0 +1,138 @@
+/* GLOBAL */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(135deg, #a7a3ff, #8fd3f4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CARD */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+}
+
+/* TITLE */
+.container h1 {
+  margin: 0 0 24px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d2d2d;
+  text-align: center;
+}
+
+/* FORM */
+.search-form {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #dcdcdc;
+  font-size: 16px;
+  background: #f7f8fc;
+  color: #2d2d2d;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-form input::placeholder{
+  color: #555555;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+.search-form button {
+  padding: 14px 26px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6c63ff, #7b74ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(108, 99, 255, 0.35);
+}
+
+/* TABLE */
+.countries-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+/* TABLE HEADER */
+.countries-table thead {
+  background: #f2f3ff;
+}
+
+.countries-table th {
+  padding: 16px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+/* TABLE BODY */
+.countries-table td {
+  padding: 16px;
+  font-size: 15px;
+  color: #2f2f2f;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* ROW HOVER */
+.countries-table tbody tr {
+  transition: background 0.25s ease;
+}
+
+.countries-table tbody tr:hover td {
+  background: #f7f8fc;
+}
+
+/* LAST ROW FIX */
+.countries-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .container h1 {
+    font-size: 28px;
+  }
+}
